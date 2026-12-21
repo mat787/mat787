@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200">
+  <style>
+    .fly   { animation: fly 7s linear infinite; }
+    .bob   { animation: bob 0.9s ease-in-out infinite alternate; }
+    .bat   { transform-origin: 112px 92px; animation: swing 0.45s ease-in-out infinite alternate; }
+    .txt   { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #d29922; }
+    .t1 { animation: blink 0.9s steps(1) infinite; }
+    .t2 { animation: blink 0.9s steps(1) 0.3s infinite; }
+    .t3 { animation: blink 0.9s steps(1) 0.6s infinite; }
+    @keyframes fly   { from { transform: translateX(-260px); } to { transform: translateX(960px); } }
+    @keyframes bob   { from { transform: translateY(-10px) rotate(-6deg); } to { transform: translateY(12px) rotate(6deg); } }
+    @keyframes swing { from { transform: rotate(-35deg); } to { transform: rotate(30deg); } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.15; } }
+  </style>
+
+  <g class="fly">
+    <g class="bob" style="transform-origin: 70px 100px">
+      <!-- speed lines -->
+      <g stroke="#8b949e" stroke-width="3" stroke-linecap="round" opacity="0.6">
+        <line x1="-40" y1="70"  x2="5"  y2="70"/>
+        <line x1="-60" y1="100" x2="0"  y2="100"/>
+        <line x1="-40" y1="130" x2="5"  y2="130"/>
+      </g>
+      <!-- legs -->
+      <g stroke="#6e4a2a" stroke-width="7" stroke-linecap="round">
+        <line x1="55" y1="165" x2="45" y2="185"/>
+        <line x1="85" y1="165" x2="95" y2="185"/>
+      </g>
+      <!-- log body -->
+      <rect x="35" y="40" width="70" height="130" rx="28" fill="#a0693a" stroke="#6e4a2a" stroke-width="4"/>
+      <path d="M48 70 Q52 110 46 150 M92 65 Q88 105 95 145 M70 140 Q73 155 68 165" stroke="#7a4e2a" stroke-width="3" fill="none"/>
+      <!-- top rings -->
+      <ellipse cx="70" cy="44" rx="33" ry="11" fill="#d9a56b" stroke="#6e4a2a" stroke-width="4"/>
+      <ellipse cx="70" cy="44" rx="20" ry="6" fill="none" stroke="#a0693a" stroke-width="2"/>
+      <ellipse cx="70" cy="44" rx="9"  ry="3" fill="none" stroke="#a0693a" stroke-width="2"/>
+      <!-- face -->
+      <ellipse cx="57" cy="82" rx="10" ry="12" fill="#fff"/>
+      <ellipse cx="84" cy="82" rx="10" ry="12" fill="#fff"/>
+      <circle cx="60" cy="85" r="5" fill="#111"/>
+      <circle cx="87" cy="85" r="5" fill="#111"/>
+      <path d="M50 66 L65 72 M91 66 L76 72" stroke="#3b2414" stroke-width="4" stroke-linecap="round"/>
+      <path d="M54 108 Q70 124 88 108" stroke="#3b2414" stroke-width="4" fill="#5a1d1d" stroke-linejoin="round"/>
+      <!-- left arm -->
+      <path d="M37 105 Q18 112 15 128" stroke="#6e4a2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <!-- right arm + bat -->
+      <g class="bat">
+        <path d="M103 100 Q115 95 118 85" stroke="#6e4a2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+        <path d="M114 90 L170 20 L182 28 L122 96 Z" fill="#c8a27a" stroke="#6e4a2a" stroke-width="3" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <!-- trailing text -->
+    <text class="txt t1" x="-235" y="60">TUNG</text>
+    <text class="txt t2" x="-185" y="110">TUNG</text>
+    <text class="txt t3" x="-235" y="160">TUNG</text>
+  </g>
+</svg>
