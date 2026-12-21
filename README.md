@@ -40,7 +40,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mat787&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=1f0d22&title_color=ff79c6&icon_color=ff79c6&text_color=ffd1ec" height="165" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=mat787&show_icons=true&hide_rank=true&hide_border=true&bg_color=1f0d22&title_color=ff79c6&icon_color=ff79c6&text_color=ffd1ec" height="165" alt="stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mat787&layout=compact&hide_border=true&bg_color=1f0d22&title_color=ff79c6&text_color=ffd1ec" height="165" alt="top languages" />
 
 <br/><br/>
