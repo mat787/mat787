@@ -9,27 +9,34 @@
       <stop offset="0" stop-color="#ff9ad5"/>
       <stop offset="1" stop-color="#ffd1ec"/>
     </linearGradient>
-        <linearGradient id="bark" x1="0" x2="1">
-      <stop offset="0" stop-color="#6b3f1f"/>
-      <stop offset=".25" stop-color="#9a6234"/>
-      <stop offset=".55" stop-color="#b47a45"/>
-      <stop offset=".85" stop-color="#8a5529"/>
-      <stop offset="1" stop-color="#5c3417"/>
-    </linearGradient>
-    <radialGradient id="ringcut" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#f3d2a2"/>
-      <stop offset=".7" stop-color="#e2b47c"/>
-      <stop offset="1" stop-color="#c48c52"/>
-    </radialGradient>
-    <linearGradient id="batg" x1="0" x2="1">
-      <stop offset="0" stop-color="#e9cfa4"/>
-      <stop offset=".5" stop-color="#d4ae78"/>
-      <stop offset="1" stop-color="#a97f4b"/>
-    </linearGradient>
-    <radialGradient id="eyeg" cx=".45" cy=".4" r=".6">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#e8e0d6"/>
-    </radialGradient>
+        <linearGradient id="wood2" x1="0" x2="1">
+  <stop offset="0" stop-color="#3d220f"/>
+  <stop offset=".18" stop-color="#7a4520"/>
+  <stop offset=".5" stop-color="#b36d34"/>
+  <stop offset=".72" stop-color="#d48b45"/>
+  <stop offset=".9" stop-color="#9a5826"/>
+  <stop offset="1" stop-color="#4a2810"/>
+</linearGradient>
+<radialGradient id="sock" cx=".5" cy=".5" r=".5">
+  <stop offset=".6" stop-color="#3a1d0b" stop-opacity=".9"/>
+  <stop offset="1" stop-color="#3a1d0b" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="eye2" cx=".42" cy=".38" r=".65">
+  <stop offset="0" stop-color="#fffdf6"/>
+  <stop offset=".75" stop-color="#efe3cf"/>
+  <stop offset="1" stop-color="#c9b293"/>
+</radialGradient>
+<linearGradient id="bat2" x1="0" x2="1">
+  <stop offset="0" stop-color="#6b3d1a"/>
+  <stop offset=".5" stop-color="#b5763d"/>
+  <stop offset="1" stop-color="#5a3214"/>
+</linearGradient>
+<linearGradient id="limb" x1="0" x2="1">
+  <stop offset="0" stop-color="#5a3214"/>
+  <stop offset=".6" stop-color="#a5622c"/>
+  <stop offset="1" stop-color="#5a3214"/>
+</linearGradient>
+
 
     <clipPath id="card"><rect width="900" height="240" rx="18"/></clipPath>
   </defs>
@@ -68,95 +75,76 @@
 
     <!-- flying sahur -->
     <g class="fly">
-      <g transform="translate(0,58) scale(.5)">
+      <g transform="translate(0,22) scale(.48)">
         <g>
-          <animateTransform attributeName="transform" type="rotate" values="-7 100 160;6 100 160;-7 100 160" dur="1.6s" repeatCount="indefinite"/>
+          <animateTransform attributeName="transform" type="rotate" values="-6 100 200;6 100 200;-6 100 200" dur="1.6s" repeatCount="indefinite"/>
           <g>
             <animateTransform attributeName="transform" type="translate" values="0 -14;0 14;0 -14" dur="1.6s" repeatCount="indefinite" additive="sum"/>
             <g stroke="#ffd1ec" stroke-width="6" stroke-linecap="round" opacity=".45">
-              <line x1="-70" y1="90" x2="-10" y2="90"/><line x1="-95" y1="150" x2="-15" y2="150"/><line x1="-70" y1="210" x2="-10" y2="210"/>
+              <line x1="-10" y1="110" x2="45" y2="110"/><line x1="-35" y1="190" x2="40" y2="190"/><line x1="-10" y1="270" x2="45" y2="270"/>
             </g>
-            <!-- ground shadow -->
-
-<!-- legs + shoes -->
-<g stroke="#4a2a12" stroke-width="3" stroke-linejoin="round">
-  <path d="M78 240 L74 278" stroke="#7a4a22" stroke-width="12" stroke-linecap="round" fill="none"/>
-  <path d="M122 240 L127 278" stroke="#7a4a22" stroke-width="12" stroke-linecap="round" fill="none"/>
-  <path d="M58 280 Q60 270 76 271 L84 272 Q90 274 89 284 L60 286 Q55 285 58 280 Z" fill="#2b2b2b"/>
-  <path d="M116 272 L132 271 Q146 271 147 281 Q148 286 142 286 L116 285 Q112 278 116 272 Z" fill="#2b2b2b"/>
+            <!-- legs -->
+<path d="M84 318 L80 372" stroke="#2e1808" stroke-width="13" stroke-linecap="round"/>
+<path d="M84 318 L80 372" stroke="url(#limb)" stroke-width="9" stroke-linecap="round"/>
+<path d="M116 318 L121 372" stroke="#2e1808" stroke-width="13" stroke-linecap="round"/>
+<path d="M116 318 L121 372" stroke="url(#limb)" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 378 Q68 368 80 368 Q88 369 89 378 Z" fill="#5a3214" stroke="#2e1808" stroke-width="2.5"/>
+<path d="M113 378 Q114 368 124 368 Q136 368 137 378 Z" fill="#5a3214" stroke="#2e1808" stroke-width="2.5"/>
+<!-- left arm (hangs) -->
+<path d="M64 180 Q48 230 46 282" stroke="#2e1808" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M64 180 Q48 230 46 282" stroke="url(#limb)" stroke-width="8" stroke-linecap="round" fill="none"/>
+<ellipse cx="46" cy="288" rx="7" ry="9" fill="#8a4f22" stroke="#2e1808" stroke-width="2.5"/>
+<!-- body: tall rounded log -->
+<path d="M70 34 Q70 18 100 17 Q130 18 130 34 L138 300 Q138 326 100 327 Q62 326 62 300 Z" fill="url(#wood2)" stroke="#2a1507" stroke-width="3.5"/>
+<!-- grain -->
+<g fill="none" stroke="#3a1d0b" stroke-linecap="round" opacity=".55">
+  <path d="M75 40 Q73 120 72 200 Q71 260 74 318" stroke-width="1.6"/>
+  <path d="M82 120 Q80 200 83 318" stroke-width="1.2"/>
+  <path d="M90 180 Q89 250 92 322" stroke-width="1"/>
+  <path d="M126 40 Q127 120 129 200 Q131 260 128 318" stroke-width="1.6"/>
+  <path d="M120 170 Q121 240 118 320" stroke-width="1.2"/>
+  <path d="M110 200 Q112 260 109 324" stroke-width="1"/>
+  <path d="M100 24 Q98 30 101 40" stroke-width="1"/>
 </g>
-<path d="M62 283 H87 M118 283 H144" stroke="#eee" stroke-width="2"/>
-<!-- left arm (back) -->
-<path d="M52 150 Q26 160 22 190" stroke="#4a2a12" stroke-width="15" stroke-linecap="round" fill="none"/>
-<path d="M52 150 Q26 160 22 190" stroke="#8a5529" stroke-width="10" stroke-linecap="round" fill="none"/>
-<g fill="#8a5529" stroke="#4a2a12" stroke-width="2.5">
-  <circle cx="22" cy="196" r="10"/>
-  <path d="M14 200 q-5 6 0 10 M20 204 q-2 7 3 9 M27 202 q1 7 6 7" fill="none" stroke-linecap="round"/>
-</g>
-<!-- log body -->
-<path d="M48 52 Q48 40 100 38 Q152 40 152 52 L156 232 Q156 252 100 254 Q44 252 44 232 Z" fill="url(#bark)" stroke="#3e2410" stroke-width="4"/>
-<!-- bark grooves -->
-<g fill="none" stroke="#4a2a12" stroke-linecap="round" opacity=".75">
-  <path d="M60 62 Q64 110 58 160 Q55 200 62 240" stroke-width="3"/>
-  <path d="M74 60 Q72 90 76 120" stroke-width="2"/>
-  <path d="M138 60 Q134 110 141 165 Q145 205 138 244" stroke-width="3"/>
-  <path d="M126 180 Q124 210 128 246" stroke-width="2"/>
-  <path d="M70 190 Q68 215 72 248" stroke-width="2"/>
-  <path d="M148 90 Q146 120 149 140" stroke-width="2"/>
-  <path d="M52 100 Q50 130 53 150" stroke-width="2"/>
-</g>
-<!-- highlight -->
-<path d="M112 58 Q120 120 116 230" stroke="#d9a066" stroke-width="5" stroke-linecap="round" fill="none" opacity=".35"/>
-<!-- knot -->
-<g transform="translate(128 214)">
-  <ellipse rx="9" ry="12" fill="#6b3f1f" stroke="#3e2410" stroke-width="2.5"/>
-  <ellipse rx="4" ry="6" fill="#3e2410"/>
-</g>
-<!-- top cut with rings and crack -->
-<ellipse cx="100" cy="50" rx="52" ry="15" fill="url(#ringcut)" stroke="#3e2410" stroke-width="4"/>
-<g fill="none" stroke="#b07a42" stroke-width="1.8">
-  <ellipse cx="100" cy="50" rx="40" ry="11"/>
-  <ellipse cx="100" cy="50" rx="28" ry="7.5"/>
-  <ellipse cx="100" cy="50" rx="16" ry="4.5"/>
-  <ellipse cx="100" cy="50" rx="6"  ry="1.8"/>
-</g>
-<path d="M100 50 L118 43 L126 45" stroke="#6b3f1f" stroke-width="2" fill="none" stroke-linecap="round"/>
-<!-- face: brows -->
-<path d="M64 92 Q76 84 92 96" stroke="#2a170a" stroke-width="7" stroke-linecap="round" fill="none"/>
-<path d="M136 92 Q124 84 108 96" stroke="#2a170a" stroke-width="7" stroke-linecap="round" fill="none"/>
+<!-- light streak on right -->
+<path d="M118 30 Q123 160 126 300" stroke="#f0a65a" stroke-width="4" fill="none" opacity=".35" stroke-linecap="round"/>
+<!-- small knot -->
+<ellipse cx="88" cy="262" rx="4" ry="7" fill="#3a1d0b" opacity=".7"/>
+<!-- eye sockets -->
+<ellipse cx="82" cy="84" rx="24" ry="26" fill="url(#sock)"/>
+<ellipse cx="120" cy="84" rx="24" ry="26" fill="url(#sock)"/>
 <!-- eyes -->
-<ellipse cx="78" cy="116" rx="16" ry="19" fill="url(#eyeg)" stroke="#2a170a" stroke-width="3"/>
-<ellipse cx="122" cy="116" rx="16" ry="19" fill="url(#eyeg)" stroke="#2a170a" stroke-width="3"/>
-<circle cx="81" cy="120" r="8" fill="#3a2414"/><circle cx="119" cy="120" r="8" fill="#3a2414"/>
-<circle cx="81" cy="120" r="4.5" fill="#000"/><circle cx="119" cy="120" r="4.5" fill="#000"/>
-<circle cx="84" cy="116" r="2.5" fill="#fff"/><circle cx="122" cy="116" r="2.5" fill="#fff"/>
-<!-- nose -->
-<path d="M100 128 Q94 144 102 146" stroke="#4a2a12" stroke-width="3" fill="none" stroke-linecap="round"/>
-<!-- mouth with teeth -->
-<path d="M68 160 Q100 196 134 160 Q100 172 68 160 Z" fill="#4a1010" stroke="#2a170a" stroke-width="3.5" stroke-linejoin="round"/>
-<path d="M74 163 Q100 172 128 163 L126 170 Q100 177 76 170 Z" fill="#fff"/>
-<path d="M88 167 V174 M100 169 V176 M112 167 V174" stroke="#ccc" stroke-width="1.5"/>
-<path d="M88 182 Q100 188 112 182" fill="#c0405a" opacity=".8"/>
-<!-- cheeks -->
-<ellipse cx="62" cy="150" rx="8" ry="5" fill="#c46a4a" opacity=".35"/>
-<ellipse cx="138" cy="150" rx="8" ry="5" fill="#c46a4a" opacity=".35"/>
+<circle cx="82" cy="84" r="17" fill="url(#eye2)" stroke="#1a0d04" stroke-width="3"/>
+<circle cx="120" cy="84" r="17" fill="url(#eye2)" stroke="#1a0d04" stroke-width="3"/>
+<circle cx="85" cy="85" r="4.8" fill="#120802"/>
+<circle cx="123" cy="85" r="4.8" fill="#120802"/>
+<circle cx="86.5" cy="83.5" r="1.4" fill="#fff"/>
+<circle cx="124.5" cy="83.5" r="1.4" fill="#fff"/>
+<!-- upper lid line -->
+<path d="M64 74 Q82 60 100 74" stroke="#1a0d04" stroke-width="2.5" fill="none" opacity=".8"/>
+<path d="M102 74 Q120 60 138 74" stroke="#1a0d04" stroke-width="2.5" fill="none" opacity=".8"/>
+<!-- long nose -->
+<path d="M101 96 Q97 118 98 136 Q101 142 106 138" stroke="#2a1507" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M103 98 Q106 118 106 134" stroke="#f0a65a" stroke-width="2" fill="none" opacity=".6"/>
+<!-- creepy thin smile -->
+<path d="M76 152 Q100 170 128 150" stroke="#1a0d04" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M74 149 Q75 153 78 154 M130 147 Q129 151 126 152" stroke="#1a0d04" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<path d="M84 158 Q100 168 118 157" stroke="#f0a65a" stroke-width="1.5" fill="none" opacity=".5"/>
+<!-- chin shading -->
+<path d="M80 172 Q100 180 122 171" stroke="#3a1d0b" stroke-width="1.5" fill="none" opacity=".4"/>
 
             <g>
-              <animateTransform attributeName="transform" type="rotate" values="-25 150 150;18 150 150;-25 150 150" dur=".8s" repeatCount="indefinite"/>
-              <!-- right arm + bat (swings around shoulder 148,150) -->
-<path d="M148 150 Q170 146 178 126" stroke="#4a2a12" stroke-width="15" stroke-linecap="round" fill="none"/>
-<path d="M148 150 Q170 146 178 126" stroke="#8a5529" stroke-width="10" stroke-linecap="round" fill="none"/>
-<!-- bat -->
-<g transform="rotate(22 180 122)">
-  <path d="M175 134 L177 78 Q179 40 180 8 Q181 -8 192 -8 Q203 -8 204 8 Q202 40 191 80 L186 134 Z" fill="url(#batg)" stroke="#5c3417" stroke-width="3" stroke-linejoin="round"/>
-  <path d="M186 60 Q187 20 189 0 M196 40 Q198 15 199 2" stroke="#b08654" stroke-width="1.5" fill="none"/>
-  <rect x="173.5" y="104" width="14" height="30" rx="3" fill="#c2185b" stroke="#5c3417" stroke-width="2.5"/>
-  <path d="M174 108 L187 112 M174 115 L187 119 M174 122 L187 126" stroke="#880e4f" stroke-width="2"/>
-  <ellipse cx="180" cy="137" rx="10" ry="4" fill="#a97f4b" stroke="#5c3417" stroke-width="2.5"/>
+              <animateTransform attributeName="transform" type="rotate" values="-14 136 182;10 136 182;-14 136 182" dur=".8s" repeatCount="indefinite"/>
+              <!-- right arm holding bat low -->
+<path d="M136 182 Q152 230 150 270" stroke="#2e1808" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M136 182 Q152 230 150 270" stroke="url(#limb)" stroke-width="8" stroke-linecap="round" fill="none"/>
+<g transform="rotate(22 150 276)">
+  <path d="M146 262 L147 300 Q146 340 140 372 Q138 386 150 387 Q162 386 160 372 Q154 340 153 300 L154 262 Z" fill="url(#bat2)" stroke="#2a1507" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="150" cy="261" rx="6" ry="2.5" fill="#8a4f22" stroke="#2a1507" stroke-width="2"/>
+  <path d="M149 300 Q148 340 146 372" stroke="#d48b45" stroke-width="1.5" fill="none" opacity=".6"/>
 </g>
-<!-- hand on grip -->
-<circle cx="180" cy="122" r="11" fill="#8a5529" stroke="#4a2a12" stroke-width="2.5"/>
-<path d="M172 118 h14 M172 124 h15 M173 130 h12" stroke="#4a2a12" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="150" cy="276" rx="8" ry="10" fill="#8a4f22" stroke="#2e1808" stroke-width="2.5"/>
+<path d="M143 272 h13 M143 278 h14" stroke="#2e1808" stroke-width="1.6" stroke-linecap="round"/>
 
             </g>
           </g>
