@@ -25,19 +25,20 @@
 
 ### Featured projects
 
-#### 🎯 JobRadar: job-offer matching with RAG
+#### 🎯 [JobRadar](https://github.com/mat787/JobRadar): job-offer matching with RAG
 
 <p align="center">
-  <img src="assets/jobradar.svg" width="100%" alt="JobRadar: top job matches for a CV" />
+  <a href="https://github.com/mat787/JobRadar"><img src="assets/jobradar-demo.gif" width="100%" alt="JobRadar app: market recap, CV-matched offers and AI offer analysis" /></a>
 </p>
 
-A platform that reads your CV and finds the job offers that actually fit it, then explains why.
+A web app that scrapes job offers every night, matches them to my CV and explains, requirement by requirement, how well I fit.
 
-- **Hybrid ranking:** vector similarity (pgvector, HNSW index) combined with tech-stack coverage from the CV
-- **LLM requirement matching** on a local model, with structured output and evidence checks against the CV. Final scores are computed in code, not by the LLM
-- **Nightly scraping pipeline** with incremental updates, deduplication and offer expiry, covered by unit tests
+- **Hybrid ranking:** semantic similarity (bge-m3 embeddings in pgvector, HNSW index) combined with tech-stack coverage from the CV
+- **AI offer analysis** on a local LLM (Gemma via LM Studio): structured output, each requirement marked met / partial / missing with evidence quoted from the CV. The final 0–100 score is computed in code, not by the LLM
+- **Market recap:** most-demanded technologies, seniority split and the skill gaps in my CV
+- **Nightly pipeline:** scraping with incremental updates, deduplication and offer expiry, then embedding and analysis of the top matches, with unit tests
 
-`Python` `PostgreSQL` `pgvector` `FastAPI` `local LLM` `RAG`
+`Python` `FastAPI` `PostgreSQL` `pgvector` `bge-m3` `Gemma` `RAG` `Docker`
 
 <details>
 <summary><b>🔍 How it works</b> (click to expand)</summary>
@@ -46,14 +47,14 @@ A platform that reads your CV and finds the job offers that actually fit it, the
 
 ```mermaid
 flowchart LR
-    A[Job boards] -->|nightly scraping| B[ETL<br/>dedup · incremental · expiry]
+    A[Job board] -->|nightly scraping| B[ETL<br/>dedup · incremental · expiry]
     B --> C[(PostgreSQL<br/>+ pgvector HNSW)]
-    D[CV upload] --> E[Embedding +<br/>tech-stack extraction]
+    D[CV] --> E[bge-m3 embedding<br/>+ tech-stack extraction]
     E --> F[Hybrid ranking<br/>similarity + coverage]
     C --> F
-    F --> G[Local LLM<br/>requirement matching]
-    G --> H[Evidence checks<br/>scores computed in code]
-    H --> I[FastAPI<br/>ranked offers]
+    F --> G[Gemma, local<br/>requirement matching]
+    G --> H[Score computed in code<br/>70% requirements · 15% nice-to-have · 15% experience]
+    H --> I[FastAPI + web UI]
 
     classDef pink fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
     classDef hot fill:#ff79c6,stroke:#ff79c6,color:#1f0d22
