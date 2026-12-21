@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a0f2e"/>
+      <stop offset="0.55" stop-color="#4a1342"/>
+      <stop offset="1" stop-color="#7a1f5c"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff9ad5"/>
+      <stop offset="1" stop-color="#ffd1ec"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="240" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .fly  { animation: fly 8s linear infinite; }
+    .bob  { transform-box: fill-box; transform-origin: center; animation: bob .9s ease-in-out infinite alternate; }
+    .bat  { transform-box: fill-box; transform-origin: 0% 100%; animation: swing .45s ease-in-out infinite alternate; }
+    .tw   { animation: tw 2.4s ease-in-out infinite; }
+    .sub  { animation: fade 3s ease-in-out infinite alternate; }
+    .cur  { animation: blink 1s steps(1) infinite; }
+    @keyframes fly   { from { transform: translateX(-200px); } to { transform: translateX(1000px); } }
+    @keyframes bob   { from { transform: translateY(-8px) rotate(-6deg); } to { transform: translateY(10px) rotate(6deg); } }
+    @keyframes swing { from { transform: rotate(-30deg); } to { transform: rotate(25deg); } }
+    @keyframes tw    { 0%,100% { opacity: .15; } 50% { opacity: 1; } }
+    @keyframes fade  { from { opacity: .65; } to { opacity: 1; } }
+    @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <!-- grid -->
+    <g stroke="#ff79c6" stroke-opacity=".07">
+      <path d="M0 40H900M0 80H900M0 120H900M0 160H900M0 200H900"/>
+      <path d="M60 0V240M120 0V240M180 0V240M240 0V240M300 0V240M360 0V240M420 0V240M480 0V240M540 0V240M600 0V240M660 0V240M720 0V240M780 0V240M840 0V240"/>
+    </g>
+    <!-- sparkles -->
+    <g fill="#ffd1ec">
+      <circle class="tw" cx="80"  cy="40"  r="2.5"/>
+      <circle class="tw" cx="820" cy="50"  r="2"   style="animation-delay:.6s"/>
+      <circle class="tw" cx="720" cy="200" r="2.5" style="animation-delay:1.2s"/>
+      <circle class="tw" cx="150" cy="195" r="2"   style="animation-delay:1.8s"/>
+      <circle class="tw" cx="610" cy="30"  r="2"   style="animation-delay:.9s"/>
+      <circle class="tw" cx="300" cy="215" r="2"   style="animation-delay:.3s"/>
+    </g>
+    <!-- title -->
+    <text x="450" y="112" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="62" font-weight="700" fill="url(#title)">mat787<tspan class="cur" fill="#ff79c6">_</tspan></text>
+    <text class="sub" x="450" y="152" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#ffb3de">data scientist  //  machine learning  //  sahur enjoyer</text>
+    <text x="450" y="182" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#c77dab">[ model status: overfitted on vibes ]</text>
+
+    <!-- flying sahur -->
+    <g class="fly">
+      <g transform="translate(0,128) scale(.5)">
+        <g class="bob">
+          <g stroke="#ffd1ec" stroke-width="4" stroke-linecap="round" opacity=".5">
+            <line x1="-40" y1="70" x2="5" y2="70"/><line x1="-60" y1="100" x2="0" y2="100"/><line x1="-40" y1="130" x2="5" y2="130"/>
+          </g>
+          <g stroke="#6e4a2a" stroke-width="7" stroke-linecap="round">
+            <line x1="55" y1="165" x2="45" y2="185"/><line x1="85" y1="165" x2="95" y2="185"/>
+          </g>
+          <rect x="35" y="40" width="70" height="130" rx="28" fill="#a0693a" stroke="#6e4a2a" stroke-width="4"/>
+          <path d="M48 70 Q52 110 46 150 M92 65 Q88 105 95 145" stroke="#7a4e2a" stroke-width="3" fill="none"/>
+          <ellipse cx="70" cy="44" rx="33" ry="11" fill="#d9a56b" stroke="#6e4a2a" stroke-width="4"/>
+          <ellipse cx="70" cy="44" rx="20" ry="6" fill="none" stroke="#a0693a" stroke-width="2"/>
+          <ellipse cx="57" cy="82" rx="10" ry="12" fill="#fff"/><ellipse cx="84" cy="82" rx="10" ry="12" fill="#fff"/>
+          <circle cx="60" cy="85" r="5" fill="#111"/><circle cx="87" cy="85" r="5" fill="#111"/>
+          <path d="M50 66 L65 72 M91 66 L76 72" stroke="#3b2414" stroke-width="4" stroke-linecap="round"/>
+          <path d="M54 108 Q70 124 88 108" stroke="#3b2414" stroke-width="4" fill="#5a1d1d"/>
+          <path d="M37 105 Q18 112 15 128" stroke="#6e4a2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <g class="bat">
+            <path d="M103 100 Q115 95 118 85" stroke="#6e4a2a" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <path d="M114 90 L170 20 L182 28 L122 96 Z" fill="#c8a27a" stroke="#6e4a2a" stroke-width="3"/>
+          </g>
+        </g>
+      </g>
+      <text x="-150" y="215" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#ff9ad5" opacity=".8">tung tung tung</text>
+    </g>
+  </g>
+  <rect width="898" height="238" x="1" y="1" rx="18" fill="none" stroke="#ff79c6" stroke-opacity=".5" stroke-width="2"/>
+</svg>

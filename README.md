@@ -1,63 +1,114 @@
 <div align="center">
 
-<img src="assets/sahur.svg" width="100%" alt="tung tung tung sahur" />
+<img src="assets/header.svg" width="100%" alt="mat787 — data scientist" />
 
-# Hej, tu mat787 👋
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=FF79C6&center=true&vCenter=true&width=600&lines=trenuj%C4%99+modele+na+danych%2C+kt%C3%B3rych+nikt+nie+czy%C5%9Bci%C5%82;df.dropna()+%E2%80%94+i+problem+znika;accuracy+99.97%25+(na+zbiorze+treningowym);tung+tung+tung+sahur+%F0%9F%AA%B5" alt="typing" />
 
-**Data scientist** · Python · ML · trochę SQL, dużo notebooków
-
-![profile views](https://komarev.com/ghpvc/?username=mat787&color=d29922&style=flat-square&label=wyświetlenia)
+![views](https://komarev.com/ghpvc/?username=mat787&color=ff79c6&style=for-the-badge&label=WIZYTY&labelColor=1f0d22)
+![status](https://img.shields.io/badge/STATUS-TRENUJE_MODEL-ff79c6?style=for-the-badge&labelColor=1f0d22)
+![gpu](https://img.shields.io/badge/GPU-100%25-ff9ad5?style=for-the-badge&labelColor=1f0d22)
 
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="assets/johnpork.svg" width="420" alt="John Pork dzwoni" />
+</p>
+
+<details>
+<summary><b>📞 odebrać od John Porka?</b> (kliknij)</summary>
+
+<br/>
+
+> **John Pork:** siema, słyszałem że twój model ma 99.97% accuracy
+>
+> **ja:** tak
+>
+> **John Pork:** na zbiorze testowym?
+>
+> **ja:** *rozłącza się*
+
+</details>
 
 ---
 
-### O mnie
+### `~/research $ python train.py`
 
-```python
-mat787 = {
-    "rola": "data scientist",
-    "na_co_dzien": ["analiza danych", "modele ML", "wizualizacje", "SQL"],
-    "teraz_ogarniam": "...",           # uzupełnij
-    "ulubiony_model": "ten, który działa na produkcji",
-    "pandas_vs_polars": "zależy od dnia",
-}
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="trening modelu" />
+</p>
+
+### `>>> import stack`
+
+<p align="center">
+  <img src="assets/tech.svg" width="100%" alt="stack technologiczny" />
+</p>
+
+<details>
+<summary><b>🔬 jak wygląda mój pipeline</b> (kliknij)</summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    A[(surowe dane)] --> B[czyszczenie<br/>90% czasu]
+    B --> C[EDA<br/>wykresiki]
+    C --> D[feature engineering]
+    D --> E{model działa?}
+    E -- nie --> F[więcej warstw]
+    F --> E
+    E -- tak --> G[produkcja 🚀]
+    G --> H[data drift]
+    H --> A
+
+    style A fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    style B fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    style C fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    style D fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    style E fill:#4a1342,stroke:#ff79c6,color:#ffd1ec
+    style F fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    style G fill:#ff79c6,stroke:#ff79c6,color:#1f0d22
+    style H fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
 ```
 
-### Czego używam
+</details>
+
+<details>
+<summary><b>🗂️ cat /var/log/ja.log</b> (kliknij, jeśli się nie boisz)</summary>
+
+```log
+[09:00] uruchamiam notebook
+[09:02] import pandas as pd
+[09:03] MemoryError
+[09:04] kupuję więcej RAM-u w chmurze
+[11:30] wykres wygląda ładnie, nikt nie wie co pokazuje
+[14:00] model gotowy. feature importance: "id_klienta" 98%
+[14:01] data leakage. zaczynam od nowa
+[17:59] commit -m "final_v3_naprawde_final"
+[18:00] John Pork dzwoni. odbieram.
+```
+
+</details>
+
+---
+
+### `>>> df.describe()`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=mat787&show_icons=true&hide_border=true&bg_color=1f0d22&title_color=ff79c6&icon_color=ff79c6&text_color=ffd1ec&ring_color=ff79c6" height="165" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mat787&layout=compact&hide_border=true&bg_color=1f0d22&title_color=ff79c6&text_color=ffd1ec" height="165" alt="top langs" />
 
-</div>
+<img src="https://streak-stats.demolab.com?user=mat787&hide_border=true&background=1F0D22&ring=FF79C6&fire=FF79C6&currStreakNum=FFD1EC&currStreakLabel=FF79C6&sideNums=FFD1EC&sideLabels=FF9AD5&dates=C77DAB&stroke=4A1342" alt="streak" />
 
-### Statystyki
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mat787&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mat787&layout=compact&theme=github_dark&hide_border=true" height="165" alt="top langs" />
-
-</div>
-
-<div align="center">
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mat787/mat787/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/mat787/mat787/output/github-snake.svg" alt="snake" />
 </picture>
 
-<sub>korelacja to nie przyczynowość, ale tung tung tung sahur to zawsze sahur 🪵</sub>
+<sub>korelacja ≠ przyczynowość · ale sahur to zawsze sahur 🪵 · a John Pork zawsze zadzwoni 🐷</sub>
 
 </div>
