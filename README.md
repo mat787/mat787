@@ -23,14 +23,89 @@
   <img src="assets/tech.svg" width="100%" alt="tech stack" />
 </p>
 
-### What I'm building
+### Featured projects
+
+#### 🎯 JobRadar: job-offer matching with RAG
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="JobRadar pipeline run" />
+  <img src="assets/jobradar.svg" width="100%" alt="JobRadar: top job matches for a CV" />
 </p>
 
-- **JobRadar**: job-offer matching platform with RAG. Hybrid ranking (pgvector + tech-stack coverage), LLM requirement matching, nightly scraping pipeline
-- **Smartwatch health analytics**: ETL for large XML exports into SQLite, anomaly detection with Isolation Forest, Streamlit dashboard
+A platform that reads your CV and finds the job offers that actually fit it, then explains why.
+
+- **Hybrid ranking:** vector similarity (pgvector, HNSW index) combined with tech-stack coverage from the CV
+- **LLM requirement matching** on a local model, with structured output and evidence checks against the CV. Final scores are computed in code, not by the LLM
+- **Nightly scraping pipeline** with incremental updates, deduplication and offer expiry, covered by unit tests
+
+`Python` `PostgreSQL` `pgvector` `FastAPI` `local LLM` `RAG`
+
+<details>
+<summary><b>🔍 How it works</b> (click to expand)</summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    A[Job boards] -->|nightly scraping| B[ETL<br/>dedup · incremental · expiry]
+    B --> C[(PostgreSQL<br/>+ pgvector HNSW)]
+    D[CV upload] --> E[Embedding +<br/>tech-stack extraction]
+    E --> F[Hybrid ranking<br/>similarity + coverage]
+    C --> F
+    F --> G[Local LLM<br/>requirement matching]
+    G --> H[Evidence checks<br/>scores computed in code]
+    H --> I[FastAPI<br/>ranked offers]
+
+    classDef pink fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    classDef hot fill:#ff79c6,stroke:#ff79c6,color:#1f0d22
+    class A,B,C,D,E,F,G,H pink
+    class I hot
+```
+
+</details>
+
+<br/>
+
+#### ⌚ Smartwatch health analytics
+
+<p align="center">
+  <img src="assets/smartwatch.svg" width="100%" alt="heart rate with anomalies flagged by Isolation Forest" />
+</p>
+
+An end-to-end system that turns a raw smartwatch export into a dashboard that flags unusual health patterns.
+
+- **ETL pipeline:** parses large XML exports (700+ MB), cleans them and loads them into SQLite
+- **Anomaly detection** with Isolation Forest, e.g. high heart rate during inactivity
+- **Interactive Streamlit dashboard** for exploring the data
+
+`Python` `SQL` `pandas` `scikit-learn` `Streamlit` `SQLite`
+
+<details>
+<summary><b>🔍 How it works</b> (click to expand)</summary>
+
+<br/>
+
+```mermaid
+flowchart LR
+    A[Smartwatch export<br/>XML 700+ MB] --> B[Parsing]
+    B --> C[Cleaning +<br/>validation]
+    C --> D[(SQLite)]
+    D --> E[Feature engineering<br/>HR · activity · time]
+    E --> F[Isolation Forest]
+    F --> G[Streamlit dashboard<br/>flagged anomalies]
+
+    classDef pink fill:#2e1530,stroke:#ff79c6,color:#ffd1ec
+    classDef hot fill:#ff79c6,stroke:#ff79c6,color:#1f0d22
+    class A,B,C,D,E,F pink
+    class G hot
+```
+
+</details>
+
+<br/>
+
+#### 🌱 Also
+
+- **BCG Platinion Hackathon:** offline crop-disease detection app (ML image-recognition module)
 
 <p align="center">
   <img src="assets/johnpork.svg" width="380" alt="John Pork is calling" />

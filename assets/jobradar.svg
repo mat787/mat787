@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f0d22"/><stop offset="1" stop-color="#3a1238"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#c2448f"/><stop offset="1" stop-color="#ff79c6"/></linearGradient></defs>
+<style>
+.in { opacity:0; animation: in .5s ease-out forwards; }
+@keyframes in { from { opacity:0; transform: translateY(6px); } to { opacity:1; transform:none; } }
+.fill { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.2s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes grow { to { transform: scaleX(1); } }
+.flow { stroke-dasharray: 6 6; animation: dash 1s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -12; } }
+.pulse { animation: pulse 1.6s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity:.5 } 50% { opacity:1 } }
+</style>
+<rect width="900" height="400" rx="18" fill="url(#g)" stroke="#ff79c6" stroke-opacity=".5" stroke-width="2"/>
+<text x="30" y="42" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#ff79c6">JobRadar</text>
+<text x="132" y="42" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#c77dab">· RAG job matching · top matches for your CV</text>
+<circle class="pulse" cx="858" cy="36" r="5" fill="#7ee787"/><text x="848" y="41" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">nightly sync</text>
+<line x1="30" y1="58" x2="870" y2="58" stroke="#ff79c6" stroke-opacity=".2"/>
+<g class="in" style="animation-delay:.1s"><rect x="30" y="78" width="230" height="292" rx="14" fill="#2e1530" stroke="#ff79c6" stroke-opacity=".45"/>
+<text x="48" y="106" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#ffd1ec">📄 cv.pdf</text>
+<text x="48" y="126" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">extracted tech stack</text></g>
+<g class="in" style="animation-delay:0.30s"><rect x="48" y="140" width="61" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="57" y="155" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">Python</text></g>
+<g class="in" style="animation-delay:0.36s"><rect x="115.2" y="140" width="40" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="124.2" y="155" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">SQL</text></g>
+<g class="in" style="animation-delay:0.42s"><rect x="160.8" y="140" width="25" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="169.8" y="155" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">R</text></g>
+<g class="in" style="animation-delay:0.48s"><rect x="48" y="170" width="61" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="57" y="185" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">pandas</text></g>
+<g class="in" style="animation-delay:0.54s"><rect x="115.2" y="170" width="104" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="124.2" y="185" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">scikit-learn</text></g>
+<g class="in" style="animation-delay:0.60s"><rect x="48" y="200" width="90" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="57" y="215" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">PostgreSQL</text></g>
+<g class="in" style="animation-delay:0.66s"><rect x="144.0" y="200" width="61" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="153.0" y="215" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">Docker</text></g>
+<g class="in" style="animation-delay:0.72s"><rect x="48" y="230" width="40" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="57" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">Git</text></g>
+<g class="in" style="animation-delay:0.78s"><rect x="93.6" y="230" width="83" height="22" rx="11" fill="#4a1342" stroke="#ff79c6"/><text x="102.6" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#ffe4f3">Streamlit</text></g>
+<g class="in" style="animation-delay:1s"><text x="48" y="310" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">embedding → pgvector (HNSW)</text>
+<text x="48" y="330" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">hybrid score = sim + coverage</text>
+<text x="48" y="350" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">LLM check → structured output</text></g>
+<path class="flow" d="M262 224 C 280 224, 280 130, 298 130" stroke="#ff79c6" stroke-opacity=".6" stroke-width="2" fill="none"/>
+<path class="flow" d="M262 224 C 280 224, 280 224, 298 224" stroke="#ff79c6" stroke-opacity=".6" stroke-width="2" fill="none"/>
+<path class="flow" d="M262 224 C 280 224, 280 318, 298 318" stroke="#ff79c6" stroke-opacity=".6" stroke-width="2" fill="none"/>
+<g class="in" style="animation-delay:0.60s"><rect x="300" y="78" width="570" height="86" rx="14" fill="#2e1530" stroke="#ff79c6" stroke-opacity="0.8"/>
+<text x="318" y="104" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffd1ec">#1  Junior Data Scientist</text>
+<text x="318" y="122" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">fintech · Warsaw · hybrid</text>
+<text x="852" y="106" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#ff79c6">0.91</text>
+<rect x="640" y="116" width="212" height="6" rx="3" fill="#4a1342"/></g>
+<rect class="fill" style="animation-delay:0.90s" x="640" y="116" width="193" height="6" rx="3" fill="url(#bar)"/>
+<g class="in" style="animation-delay:1.00s"><rect x="318" y="132" width="76" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="327" y="147" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ Python</text></g>
+<g class="in" style="animation-delay:1.06s"><rect x="399.6" y="132" width="54" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="408.6" y="147" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ SQL</text></g>
+<g class="in" style="animation-delay:1.12s"><rect x="459.6" y="132" width="119" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="468.6" y="147" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ scikit-learn</text></g>
+<g class="in" style="animation-delay:1.18s"><rect x="584.4" y="132" width="76" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="593.4" y="147" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ pandas</text></g>
+<g class="in" style="animation-delay:1.20s"><rect x="666.0" y="132" width="68" height="22" rx="11" fill="#2a1a2a" stroke="#6e5a6a"/><text x="675.0" y="147" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84" text-decoration="line-through">Airflow</text></g>
+<g class="in" style="animation-delay:0.95s"><rect x="300" y="176" width="570" height="86" rx="14" fill="#2e1530" stroke="#ff79c6" stroke-opacity="0.35"/>
+<text x="318" y="202" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffd1ec">#2  Data Analyst</text>
+<text x="318" y="220" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">consulting · Warsaw</text>
+<text x="852" y="204" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#ff79c6">0.87</text>
+<rect x="640" y="214" width="212" height="6" rx="3" fill="#4a1342"/></g>
+<rect class="fill" style="animation-delay:1.25s" x="640" y="214" width="184" height="6" rx="3" fill="url(#bar)"/>
+<g class="in" style="animation-delay:1.35s"><rect x="318" y="230" width="54" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="327" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ SQL</text></g>
+<g class="in" style="animation-delay:1.41s"><rect x="378.0" y="230" width="40" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="387.0" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ R</text></g>
+<g class="in" style="animation-delay:1.47s"><rect x="423.6" y="230" width="76" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="432.6" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ Python</text></g>
+<g class="in" style="animation-delay:1.53s"><rect x="505.20000000000005" y="230" width="104" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="514.2" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ PostgreSQL</text></g>
+<g class="in" style="animation-delay:1.55s"><rect x="615.6" y="230" width="76" height="22" rx="11" fill="#2a1a2a" stroke="#6e5a6a"/><text x="624.6" y="245" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84" text-decoration="line-through">Power BI</text></g>
+<g class="in" style="animation-delay:1.30s"><rect x="300" y="274" width="570" height="86" rx="14" fill="#2e1530" stroke="#ff79c6" stroke-opacity="0.35"/>
+<text x="318" y="300" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#ffd1ec">#3  ML Engineer Intern</text>
+<text x="318" y="318" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84">AI startup · remote</text>
+<text x="852" y="302" text-anchor="end" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#ff79c6">0.78</text>
+<rect x="640" y="312" width="212" height="6" rx="3" fill="#4a1342"/></g>
+<rect class="fill" style="animation-delay:1.60s" x="640" y="312" width="165" height="6" rx="3" fill="url(#bar)"/>
+<g class="in" style="animation-delay:1.70s"><rect x="318" y="328" width="76" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="327" y="343" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ Python</text></g>
+<g class="in" style="animation-delay:1.76s"><rect x="399.6" y="328" width="76" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="408.6" y="343" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ Docker</text></g>
+<g class="in" style="animation-delay:1.82s"><rect x="481.20000000000005" y="328" width="54" height="22" rx="11" fill="#1d3a26" stroke="#3fb950"/><text x="490.20000000000005" y="343" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#7ee787">✓ Git</text></g>
+<g class="in" style="animation-delay:1.90s"><rect x="541.2" y="328" width="68" height="22" rx="11" fill="#2a1a2a" stroke="#6e5a6a"/><text x="550.2" y="343" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84" text-decoration="line-through">PyTorch</text></g>
+<g class="in" style="animation-delay:1.96s"><rect x="615.6" y="328" width="40" height="22" rx="11" fill="#2a1a2a" stroke="#6e5a6a"/><text x="624.6" y="343" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11" fill="#8b6d84" text-decoration="line-through">AWS</text></g>
+</svg>
