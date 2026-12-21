@@ -20,7 +20,7 @@
   <g class="pop">
     <g class="shake">
       <rect x="20" y="15" width="400" height="220" rx="26" fill="#1f0d22" stroke="#ff79c6" stroke-width="2.5"/>
-      <text x="220" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#c77dab">📞 połączenie przychodzące</text>
+      <text x="220" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#c77dab">📞 incoming call</text>
       <!-- ring waves -->
       <circle class="ring" cx="90" cy="125" r="46" fill="none" stroke="#ff79c6" stroke-width="3"/>
       <circle class="ring" cx="90" cy="125" r="46" fill="none" stroke="#ff79c6" stroke-width="3" style="animation-delay:.7s"/>
@@ -37,19 +37,19 @@
       <path d="M84 156 L90 170 L96 156 Z" fill="#fff"/><path d="M89 158 L91 158 L92 170 L88 170 Z" fill="#d63a6e"/>
       <!-- text -->
       <text x="160" y="112" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#ffd1ec">John Pork</text>
-      <text x="160" y="138" font-family="Arial, sans-serif" font-size="15" fill="#ff9ad5">dzwoni<tspan class="dots">...</tspan></text>
+      <text x="160" y="138" font-family="Arial, sans-serif" font-size="15" fill="#ff9ad5">calling<tspan class="dots">...</tspan></text>
       <text x="160" y="160" font-family="Arial, sans-serif" font-size="12" fill="#8b6d84">mobile · Pork Industries</text>
       <!-- buttons -->
       <g>
         <circle cx="175" cy="200" r="20" fill="#e0425e"/>
         <path d="M165 203 q10 -9 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
-        <text x="210" y="205" font-family="Arial, sans-serif" font-size="12" fill="#8b6d84">odrzuć</text>
+        <text x="210" y="205" font-family="Arial, sans-serif" font-size="12" fill="#8b6d84">decline</text>
       </g>
       <g class="green">
         <circle cx="300" cy="200" r="20" fill="#3fb950"/>
         <path d="M290 197 q10 9 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
       </g>
-      <text x="330" y="205" font-family="Arial, sans-serif" font-size="12" fill="#8b6d84">odbierz</text>
+      <text x="330" y="205" font-family="Arial, sans-serif" font-size="12" fill="#8b6d84">accept</text>
     </g>
   </g>
 </svg>

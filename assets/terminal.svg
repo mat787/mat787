@@ -19,17 +19,17 @@
   <rect width="760" height="330" rx="14" fill="#1a0b1d" stroke="#ff79c6" stroke-opacity=".6" stroke-width="2"/>
   <path d="M0 14 A14 14 0 0 1 14 0 H746 A14 14 0 0 1 760 14 V34 H0 Z" fill="#2e1530"/>
   <circle cx="22" cy="17" r="6" fill="#ff5f87"/><circle cx="42" cy="17" r="6" fill="#ffbd5c"/><circle cx="62" cy="17" r="6" fill="#7ee787"/>
-  <text x="380" y="22" text-anchor="middle" fill="#c77dab" style="font-size:12px">mat787@gpu-cluster: ~/research</text>
+  <text x="380" y="22" text-anchor="middle" fill="#c77dab" style="font-size:12px">mat787@workstation: ~/projects/jobradar</text>
   <rect x="20" y="222" width="560" height="10" rx="5" fill="#2e1530"/>
   <rect class="bar" x="20" y="222" width="560" height="10" rx="5" fill="#ff79c6"/>
-    <text class="s0" x="20" y="64"><tspan fill="#ff79c6">❯</tspan><tspan fill="#ffd1ec"> python train.py --model sahur-net --epochs 4 --gpus 8</tspan></text>
-  <text class="s1" x="20" y="90"><tspan fill="#8b6d84">[INFO] loading dataset: 1.2B rows of pure vibes ............ ok</tspan></text>
-  <text class="s2" x="20" y="112"><tspan fill="#8b6d84">[INFO] cuda devices: 8x H100 (pożyczone od Johna Porka)</tspan></text>
-  <text class="s3" x="20" y="140"><tspan fill="#ffd1ec">epoch 1/4  loss: 2.4310  acc: 41.2%</tspan></text>
-  <text class="s4" x="20" y="162"><tspan fill="#ffd1ec">epoch 2/4  loss: 0.9127  acc: 78.5%</tspan></text>
-  <text class="s5" x="20" y="184"><tspan fill="#ffd1ec">epoch 3/4  loss: 0.1402  acc: 96.1%</tspan></text>
-  <text class="s6" x="20" y="206"><tspan fill="#ffd1ec">epoch 4/4  loss: 0.0007  acc: 99.97%  </tspan><tspan fill="#ff9ad5">(trust me bro)</tspan></text>
-  <text class="s7" x="20" y="262"><tspan fill="#7ee787">✔ model saved → models/sahur-net-final-final-v2.pkl</tspan></text>
-  <text class="s8" x="20" y="284"><tspan fill="#ffbd5c">⚠ p-value: 0.049 (publikujemy)</tspan></text>
+    <text class="s0" x="20" y="64"><tspan fill="#ff79c6">❯</tspan><tspan fill="#ffd1ec"> python -m jobradar.match --cv cv.pdf --top 5</tspan></text>
+  <text class="s1" x="20" y="90"><tspan fill="#8b6d84">[etl]    scraped 3,214 offers · 412 new · 97 expired · 58 duplicates removed</tspan></text>
+  <text class="s2" x="20" y="112"><tspan fill="#8b6d84">[embed]  indexing into pgvector (HNSW, cosine) ................. done</tspan></text>
+  <text class="s3" x="20" y="140"><tspan fill="#ffd1ec">[rank]   hybrid score = vector similarity + tech-stack coverage</tspan></text>
+  <text class="s4" x="20" y="162"><tspan fill="#ffd1ec">[llm]    requirement matching · structured output · evidence checks</tspan></text>
+  <text class="s5" x="20" y="184"><tspan fill="#ffd1ec">[test]   pytest: all tests passed</tspan></text>
+  <text class="s6" x="20" y="206"><tspan fill="#ffd1ec">[result] top match: Junior Data Scientist · score </tspan><tspan fill="#ff79c6">0.91</tspan></text>
+  <text class="s7" x="20" y="262"><tspan fill="#7ee787">✔ pipeline finished · report saved → reports/matches.html</tspan></text>
+  <text class="s8" x="20" y="284"><tspan fill="#c77dab">  SQL · Python · R · ML · LLMs</tspan></text>
   <text class="s9" x="20" y="310"><tspan fill="#ff79c6">❯</tspan><tspan class="cur" fill="#ffd1ec"> █</tspan></text>
 </svg>

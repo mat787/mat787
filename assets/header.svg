@@ -43,8 +43,8 @@
     </g>
     <!-- title -->
     <text x="450" y="112" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="62" font-weight="700" fill="url(#title)">mat787<tspan class="cur" fill="#ff79c6">_</tspan></text>
-    <text class="sub" x="450" y="152" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#ffb3de">data scientist  //  machine learning  //  sahur enjoyer</text>
-    <text x="450" y="182" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#c77dab">[ model status: overfitted on vibes ]</text>
+    <text class="sub" x="450" y="152" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="18" fill="#ffb3de">data analyst  //  data science  //  machine learning</text>
+    <text x="450" y="182" text-anchor="middle" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#c77dab">Warsaw · Applied Computer Science @ WUT</text>
 
     <!-- flying sahur -->
     <g class="fly">
